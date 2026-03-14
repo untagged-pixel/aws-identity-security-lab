@@ -1,0 +1,14 @@
+@'
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::783764589032:user/lab-user"
+      },
+      "Action": "sts:AssumeRole"
+    }
+  ]
+}
+'@ | Set-Content .\iam\role-assumption-policy.json

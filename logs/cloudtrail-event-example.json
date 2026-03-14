@@ -1,0 +1,58 @@
+@'
+{
+  "eventVersion": "1.11",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA3M7ACRHUJX4TJQME4",
+    "arn": "arn:aws:iam::783764589032:user/lab-user",
+    "accountId": "783764589032",
+    "accessKeyId": "REDACTED",
+    "userName": "lab-user",
+    "sessionContext": {
+      "attributes": {
+        "creationDate": "2026-03-14T09:57:14Z",
+        "mfaAuthenticated": "false"
+      }
+    },
+    "invokedBy": "AWS Internal"
+  },
+  "eventTime": "2026-03-14T09:57:50Z",
+  "eventSource": "sts.amazonaws.com",
+  "eventName": "AssumeRole",
+  "awsRegion": "us-east-2",
+  "sourceIPAddress": "AWS Internal",
+  "userAgent": "AWS Internal",
+  "requestParameters": {
+    "roleArn": "arn:aws:iam::783764589032:role/lab-investigation-role",
+    "roleSessionName": "lab-user"
+  },
+  "responseElements": {
+    "credentials": {
+      "accessKeyId": "REDACTED",
+      "sessionToken": "REDACTED",
+      "expiration": "REDACTED"
+    },
+    "assumedRoleUser": {
+      "assumedRoleId": "AROA3M7ACRHUCSFPL6FDB:lab-user",
+      "arn": "arn:aws:sts::783764589032:assumed-role/lab-investigation-role/lab-user"
+    }
+  },
+  "additionalEventData": {
+    "ExtendedRequestId": "MTp1cy1lYXN0LTI6UzoxNzczNDgyMjcwODk2OlI6YldDSWlIaW8="
+  },
+  "requestID": "ebbd378c-cb94-4bb8-94bc-c5188c490001",
+  "eventID": "7128d364-1117-4b0d-a246-cb98e974a4f0",
+  "readOnly": true,
+  "resources": [
+    {
+      "accountId": "783764589032",
+      "type": "AWS::IAM::Role",
+      "ARN": "arn:aws:iam::783764589032:role/lab-investigation-role"
+    }
+  ],
+  "eventType": "AwsApiCall",
+  "managementEvent": true,
+  "recipientAccountId": "783764589032",
+  "eventCategory": "Management"
+}
+'@ | Set-Content .\logs\cloudtrail-event-example.json
