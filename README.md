@@ -65,5 +65,5 @@ Initial repository structure created.
 Scaffold only. Folder structure and lab goals are set. `security-hardening` is the working
 branch and the repository default.
 
-Completed: repository structure, lab goals, least-privilege policy scope.
-Outstanding: IAM policy creation, role assumption, CloudTrail capture, investigation write-up.
+Completed: repository structure, least-privilege S3 policy, MFA-gated role trust policy, CloudTrail investigation queries.
+Outstanding: live CloudTrail capture, role assumption run-through, write-up from real events.
