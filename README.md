@@ -57,7 +57,13 @@ Analyze CloudTrail logs to understand role assumption activity.
 
 ---
 
-Status
 
 Initial repository structure created.  
-Lab environment and investigation examples will be added.
+
+## Current state
+
+Scaffold only. Folder structure and lab goals are set. `security-hardening` is the working
+branch and the repository default.
+
+Completed: repository structure, lab goals, least-privilege policy scope.
+Outstanding: IAM policy creation, role assumption, CloudTrail capture, investigation write-up.
